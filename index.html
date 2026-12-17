@@ -1,0 +1,81 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KG khuyến nông</title>
+<style>
+:root{--bg:#f6f7f2;--card:#fff;--ink:#1d2a1f;--mut:#667064;--line:#dfe3d8;--green:#2f6b3c;--red:#a8322d;--amber:#8a5a00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:16px}h1{font-size:22px;margin:8px 0}h3{margin:18px 0 6px}
+nav button{border:0;background:none;padding:8px 12px;font:inherit;cursor:pointer;border-bottom:3px solid transparent;color:var(--mut)}
+nav button.on{border-color:var(--green);color:var(--ink);font-weight:600}nav{border-bottom:1px solid var(--line);margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+input,select{font:inherit;padding:9px;border:1px solid var(--line);border-radius:8px}#q{width:min(100%,640px)}
+.btn{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:3px 11px;margin:3px;cursor:pointer;font:inherit;font-size:13px}
+.tag{font-size:12px;padding:1px 8px;border-radius:10px;background:#eef1e8;margin-left:6px}.mut{color:var(--mut);font-size:13px}
+.ĐÚNG{color:var(--green);font-weight:700}.SAI{color:var(--red);font-weight:700}.THIẾU{color:var(--amber);font-weight:700}
+table{border-collapse:collapse;width:100%;background:var(--card)}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.scroll{overflow-x:auto}.warn{background:#fff3cd;border:1px solid #e3c56b;border-radius:8px;padding:8px 12px}
+svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+</style></head><body><main>
+<h1>Đồ thị tri thức khuyến nông</h1><div id="banner"></div>
+<nav id="nav"></nav><div id="view"></div>
+</main><script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const get=u=>fetch(u).then(r=>r.json()).then(d=>{if(d&&d.error)throw d.error;return d}).catch(e=>{$("#view").innerHTML=`<div class="warn">${esc(e)}</div>`;throw e});
+let S;
+const ev=list=>list.map(e=>`<div class="mut">“${esc(e.sentence||"(không lưu câu gốc)")}” ${e.url&&/^https:\/\//.test(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener">▶ xem đoạn video</a>`:""}<br>Luật: ${esc(e.rule)}</div>`).join("");
+
+const cls={"KHỚP":"ĐÚNG","TRÁI":"SAI","CHƯA RÕ":"THIẾU"};
+const link=u=>/^https:\/\//.test(u)?esc(u):"#";
+const tabs={
+"Đúng hay sai":async()=>{
+ const d=await get("/api/check"),n=d.res;
+ const line=(t,r)=>`<div class="card"><b>${t}</b>: <span class="ĐÚNG">${r.count["KHỚP"]} khớp tài liệu</span> · <span class="SAI">${r.count["TRÁI"]} trái tài liệu</span> · <span class="THIẾU">${r.count["CHƯA RÕ"]} chưa rõ</span><br>KG có ${r.covered}/${r.total_facts} ý mà tài liệu đối chiếu nêu</div>`;
+ $("#view").innerHTML=`<p>Máy so từng quan hệ với tài liệu trong <code>tai_lieu.json</code>. <b>Chưa rõ không phải là sai</b>: tài liệu không nhắc tới, cần bạn kiểm tra. Khớp tài liệu cũng chưa chắc video nói đúng như vậy, xem tab Chấm đúng/sai.</p>`+line("Kết quả đối chiếu",n)+
+ `<div class="scroll"><table><tr><th>Quan hệ</th><th>Kết quả</th><th>Nguồn đối chiếu</th><th>Video nói</th></tr>${n.rows.map(r=>`<tr><td><b>${esc(r.source)}</b> ${esc(S.labels[r.type]||r.type)} <b>${esc(r.target)}</b></td><td class="${cls[r.verdict]}">${r.verdict}</td><td>${r.sources.map(s=>`<a href="${link(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join("<br>")||"—"}</td><td>${ev(r.evidence.slice(0,1))}</td></tr>`).join("")}</table></div>
+ <h3>Tài liệu có nêu mà KG chưa có (${n.missing.length})</h3><div class="card mut">${n.missing.map(m=>`${esc(m[0])} ${esc(S.labels[m[1]]||m[1])} ${esc(m[2])}`).join("<br>")}</div>`;
+},
+"Hỏi đáp":()=>{
+ const ex=["Lúa bị những sâu bệnh gì?","Rầy nâu trị bằng thuốc gì?","Triệu chứng của đạo ôn là gì?","Bị đạo ôn thì không nên làm gì?","Chess có trị được đạo ôn không?","Cải tạo đất phèn bằng gì?"];
+ $("#view").innerHTML=`<form id="f"><input id="q" placeholder="Hỏi bằng tiếng Việt có dấu…"> <button class="btn">Hỏi</button></form>
+ <div>${ex.map(x=>`<button class="chip">${x}</button>`).join("")}</div><div id="ans"></div>`;
+ const run=async()=>{const r=await get("/api/ask?q="+encodeURIComponent($("#q").value));
+  $("#ans").innerHTML=!r.understood?`<div class="card">${esc(r.message)}</div>`:`<p class="mut">${esc(r.interpretation)}</p>${r.message?`<div class="card"><b>${esc(r.message)}</b></div>`:""}`+
+  r.answers.map(a=>`<div class="card"><b>${esc(a.name)}</b><span class="tag">điểm bằng chứng ${a.score}</span><span class="tag">${a.n_videos} video</span>${a.checked?'<span class="tag">✔ đã kiểm tra tay</span>':""}${ev(a.evidence)}</div>`).join("")};
+ $("#f").onsubmit=e=>{e.preventDefault();run()};
+ document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{$("#q").value=b.textContent;run()});
+},
+"Bộ câu hỏi":async()=>{
+ $("#view").textContent="Đang chấm…";const d=await get("/api/eval");
+ const sum=(t,r)=>`<div class="card"><b>${t}</b><br>Câu thường: <span class="ĐÚNG">${r.normal.ĐÚNG} đúng</span> · <span class="SAI">${r.normal.SAI} sai</span> · <span class="THIẾU">${r.normal.THIẾU} thiếu</span> / ${r.normal.total}<br>Câu bẫy: ${r.trap.ĐÚNG}/${r.trap.total} không bị lừa<br>Câu ngoài video: ${r.oos.ĐÚNG}/${r.oos.total} KG im lặng đúng (không bịa)</div>`;
+ const pr=(t,p)=>`<div class="card"><b>${t}</b>: ${p.reviewed?`${(p.precision*100).toFixed(0)}% đúng (khoảng tin cậy 95%: ${(p.low*100).toFixed(0)}–${(p.high*100).toFixed(0)}%), đã chấm ${p.reviewed}/${p.sample}`:"chưa chấm tay"}</div>`;
+ $("#view").innerHTML=sum("Kết quả bộ câu hỏi",d.res)+pr("Precision chấm tay",d.precision)+
+ `<div class="scroll"><table><tr><th>Mã</th><th>Câu hỏi</th><th>KG trả lời</th><th>Kết quả</th></tr>${d.res.rows.map((r,i)=>`<tr><td>${r.id}${r.kind=="trap"?" (bẫy)":r.kind=="oos"?" (ngoài video)":""}</td><td>${esc(r.question)}<div class="mut">mong đợi một trong: ${esc(r.expect_any.join(", ")||"—")}</div></td><td>${esc(r.got.join(", ")||"—")}</td><td class="${r.status}">${r.status}</td></tr>`).join("")}</table></div>`;
+},
+"Chấm đúng/sai":async(which="new")=>{
+ const list=await get("/api/sample?kg="+which);
+ $("#view").innerHTML=`<p>Mở video, nghe đúng đoạn đó rồi chấm. <b>Đúng</b> = video thật sự nói như vậy và đúng chuyên môn.</p>
+ <span class="mut" id="cnt"></span>`+
+ list.map((e,i)=>`<div class="card"><b>${i+1}. ${esc(e.source)}</b> — ${esc(S.labels[e.type]||e.type)} → <b>${esc(e.target)}</b>${ev(e.evidence.slice(0,3))}<p><button class="chip" data-i="${i}" data-ok="1">✔ Đúng</button><button class="chip" data-i="${i}" data-ok="">✘ Sai</button> <b id="v${i}"></b></p></div>`).join("");
+ const show=()=>{list.forEach((e,i)=>$("#v"+i).innerHTML=e.verdict==null?"":e.verdict?'<span class="ĐÚNG">Đúng</span>':'<span class="SAI">Sai</span>');$("#cnt").textContent=`đã chấm ${list.filter(e=>e.verdict!=null).length}/${list.length}`};
+ show();
+ document.querySelectorAll("[data-i]").forEach(b=>b.onclick=async()=>{const e=list[b.dataset.i],ok=!!b.dataset.ok;
+  await fetch("/api/review",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({key:e.key,ok})});e.verdict=ok;show()});
+},
+"Đồ thị":()=>{
+ $("#view").innerHTML=`<select id="node">${S.names.map(n=>`<option>${esc(n)}</option>`).join("")}</select><div id="g"></div>`;
+ const draw=async()=>{const id=$("#node").value,E=await get("/api/graph?id="+encodeURIComponent(id));
+  const others=[...new Set(E.map(e=>e.source==id?e.target:e.source))],H=Math.max(360,others.length*22),R=Math.min(H/2-30,300);
+  const pos=i=>{const a=2*Math.PI*i/others.length;return[450+Math.cos(a)*R*1.05,H/2+Math.sin(a)*R]};
+  $("#g").innerHTML=`<svg viewBox="0 0 900 ${H}">${others.map((o,i)=>{const[x,y]=pos(i),rs=E.filter(e=>e.source==o||e.target==o).map(e=>(e.source==id?"→ ":"← ")+(S.labels[e.type]||e.type)).join(", ");
+   return`<line x1="450" y1="${H/2}" x2="${x}" y2="${y}" stroke="#b8c2b0"/><circle cx="${x}" cy="${y}" r="5" fill="#2f6b3c"/><text x="${x}" y="${y-9}" text-anchor="middle" font-size="13">${esc(o)}</text><text x="${x}" y="${y+17}" text-anchor="middle" font-size="10" fill="#667064">${esc(rs)}</text>`}).join("")}<circle cx="450" cy="${H/2}" r="10" fill="#8a5a00"/><text x="450" y="${H/2-16}" text-anchor="middle" font-weight="700">${esc(id)}</text></svg>`};
+ $("#node").onchange=draw;if(S.names.includes("lúa"))$("#node").value="lúa";draw();
+},
+"Thống kê":()=>{
+ $("#view").innerHTML=`<div class="card">${S.nodes} nút · ${S.edges} quan hệ<br>${Object.entries(S.types).map(([k,v])=>`${esc(S.labels[k]||k)}: ${v}`).join(" · ")}</div>
+ <h3>Quan hệ bị loại vì trái chuyên môn (${S.n_rejected})</h3>${S.rejected.map(r=>`<div class="card"><b>${esc(r.source)} – ${esc(r.target)}</b>: ${esc(r.reason)}<div class="mut">“${esc(r.sentence)}”</div></div>`).join("")||"<p class=mut>Không có.</p>"}`;
+}};
+(async()=>{S=await get("/api/summary");
+ if(S.meta.demo)$("#banner").innerHTML='<div class="warn">Đang chạy DỮ LIỆU THỬ (câu mẫu), không phải từ video. Chạy <code>python build_kg.py</code> để dùng dữ liệu thật.</div>';
+ Object.keys(tabs).forEach((t,i)=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));b.classList.add("on");tabs[t]()};$("#nav").appendChild(b);if(!i)b.click()})})();
+</script></body></html>

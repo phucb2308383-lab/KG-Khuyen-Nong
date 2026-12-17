@@ -1,0 +1,2269 @@
+{
+ "meta": {
+  "demo": false,
+  "n_videos": 31,
+  "built": "2026-12-16 03:23"
+ },
+ "nodes": [
+  {
+   "id": "vàng lá",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "5eDR1OrczhQ",
+    "9qu5cv63hc8",
+    "ERr02Es6vvg",
+    "SN_taVMWw8k",
+    "U-fy4IrSePo",
+    "bKBtzNVNa3I",
+    "hDbBB3cY3lk",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "lúa",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_5438",
+   "videos": [
+    "-4FbTiCbX8c",
+    "3AHaQISJyEw",
+    "5eDR1OrczhQ",
+    "6wSDvqg57J4",
+    "8hn7TGw2LjQ",
+    "9qu5cv63hc8",
+    "AVESItOjOWw",
+    "DNcu1yJ0zyA",
+    "ERr02Es6vvg",
+    "F-AXmP4tSJQ",
+    "Ga73ilbRjII",
+    "Hob_2QWOsVc",
+    "QZVt_l2jcFc",
+    "Qe8BSEEBjw8",
+    "SN_taVMWw8k",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY",
+    "_Em4C3S2tC8",
+    "bKBtzNVNa3I",
+    "eXUA1oY972E",
+    "hDbBB3cY3lk",
+    "jSEwcloOvSk",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "thăm đồng",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "3AHaQISJyEw",
+    "5eDR1OrczhQ",
+    "6wSDvqg57J4",
+    "AVESItOjOWw",
+    "F-AXmP4tSJQ",
+    "M6QvMmUDR7E",
+    "Wqodv5HPkE0",
+    "eXUA1oY972E",
+    "hDbBB3cY3lk"
+   ]
+  },
+  {
+   "id": "phun thuốc",
+   "type": "Technique",
+   "kind": "generic",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "AVESItOjOWw",
+    "F-AXmP4tSJQ",
+    "Hob_2QWOsVc",
+    "QZVt_l2jcFc",
+    "Qe8BSEEBjw8",
+    "U-fy4IrSePo",
+    "Zvd1C-8zsqY",
+    "eXUA1oY972E"
+   ]
+  },
+  {
+   "id": "chọn giống",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "8hn7TGw2LjQ",
+    "DNcu1yJ0zyA"
+   ]
+  },
+  {
+   "id": "vôi",
+   "type": "Pesticide_Fertilizer",
+   "kind": "amendment",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "phân lân",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "9qu5cv63hc8",
+    "DNcu1yJ0zyA",
+    "ERr02Es6vvg",
+    "Ga73ilbRjII",
+    "Hob_2QWOsVc",
+    "QZVt_l2jcFc",
+    "Qe8BSEEBjw8",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I",
+    "eXUA1oY972E",
+    "hDbBB3cY3lk",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "phân kali",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "",
+   "videos": [
+    "-4FbTiCbX8c",
+    "AVESItOjOWw",
+    "ERr02Es6vvg",
+    "Ga73ilbRjII",
+    "Hob_2QWOsVc",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "đạo ôn",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_16025",
+   "videos": [
+    "3AHaQISJyEw",
+    "5eDR1OrczhQ",
+    "ERr02Es6vvg",
+    "Qe8BSEEBjw8",
+    "SN_taVMWw8k",
+    "Wqodv5HPkE0",
+    "_Em4C3S2tC8",
+    "eXUA1oY972E",
+    "hDbBB3cY3lk",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "bón phân",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw",
+    "5eDR1OrczhQ",
+    "6wSDvqg57J4",
+    "8hn7TGw2LjQ",
+    "ERr02Es6vvg",
+    "Ga73ilbRjII",
+    "Hob_2QWOsVc",
+    "Qe8BSEEBjw8",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I",
+    "eXUA1oY972E",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "lem lép hạt",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw",
+    "ERr02Es6vvg",
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "gãy cổ bông",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw"
+   ]
+  },
+  {
+   "id": "đạo ôn lá",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw",
+    "AVESItOjOWw",
+    "SN_taVMWw8k",
+    "eXUA1oY972E"
+   ]
+  },
+  {
+   "id": "đạo ôn cổ bông",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw",
+    "AVESItOjOWw",
+    "SN_taVMWw8k",
+    "hDbBB3cY3lk",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "fullsize",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw",
+    "hDbBB3cY3lk"
+   ]
+  },
+  {
+   "id": "cháy lá",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "3AHaQISJyEw",
+    "ERr02Es6vvg",
+    "HQtAJ2G0AOs",
+    "Qe8BSEEBjw8",
+    "_Em4C3S2tC8",
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "happy gold",
+   "type": "Pesticide_Fertilizer",
+   "kind": "other",
+   "agrovoc_uri": "",
+   "videos": [
+    "5eDR1OrczhQ",
+    "hDbBB3cY3lk"
+   ]
+  },
+  {
+   "id": "rầy nâu",
+   "type": "Pest_Disease",
+   "kind": "insect",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_25204",
+   "videos": [
+    "5eDR1OrczhQ",
+    "8hn7TGw2LjQ",
+    "AVESItOjOWw",
+    "F-AXmP4tSJQ",
+    "SN_taVMWw8k",
+    "eXUA1oY972E"
+   ]
+  },
+  {
+   "id": "sắn",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_4579",
+   "videos": [
+    "5eDR1OrczhQ"
+   ]
+  },
+  {
+   "id": "sâu đục thân",
+   "type": "Pest_Disease",
+   "kind": "insect",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_30329",
+   "videos": [
+    "5eDR1OrczhQ",
+    "AVESItOjOWw",
+    "F-AXmP4tSJQ",
+    "SN_taVMWw8k",
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "đất phèn",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "5eDR1OrczhQ",
+    "ERr02Es6vvg",
+    "Hob_2QWOsVc",
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "cam",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1647",
+   "videos": [
+    "5eDR1OrczhQ",
+    "6wSDvqg57J4",
+    "9qu5cv63hc8",
+    "Hob_2QWOsVc",
+    "QZVt_l2jcFc",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "luân canh",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "6wSDvqg57J4",
+    "Qe8BSEEBjw8"
+   ]
+  },
+  {
+   "id": "chanh",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1638",
+   "videos": [
+    "6wSDvqg57J4"
+   ]
+  },
+  {
+   "id": "phân đạm",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "",
+   "videos": [
+    "6wSDvqg57J4",
+    "9qu5cv63hc8",
+    "AVESItOjOWw",
+    "ERr02Es6vvg",
+    "F-AXmP4tSJQ",
+    "Ga73ilbRjII",
+    "Hob_2QWOsVc",
+    "QZVt_l2jcFc",
+    "Qe8BSEEBjw8",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY",
+    "_Em4C3S2tC8",
+    "bKBtzNVNa3I",
+    "eXUA1oY972E",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "npk",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "",
+   "videos": [
+    "6wSDvqg57J4",
+    "ERr02Es6vvg",
+    "F-AXmP4tSJQ",
+    "Hob_2QWOsVc",
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "bón phân cân đối",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "6wSDvqg57J4",
+    "F-AXmP4tSJQ",
+    "Qe8BSEEBjw8",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "thối rễ",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "6wSDvqg57J4",
+    "HQtAJ2G0AOs",
+    "U-fy4IrSePo",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "dừa",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1716",
+   "videos": [
+    "6wSDvqg57J4",
+    "HQtAJ2G0AOs",
+    "Hob_2QWOsVc"
+   ]
+  },
+  {
+   "id": "ngô",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_8504",
+   "videos": [
+    "6wSDvqg57J4",
+    "Hob_2QWOsVc",
+    "OHCMuyPd3R8",
+    "QZVt_l2jcFc"
+   ]
+  },
+  {
+   "id": "phân bón",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_2862",
+   "videos": [
+    "8hn7TGw2LjQ",
+    "DNcu1yJ0zyA",
+    "ERr02Es6vvg",
+    "Ga73ilbRjII",
+    "Hob_2QWOsVc",
+    "OHCMuyPd3R8",
+    "QZVt_l2jcFc",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Wqodv5HPkE0",
+    "Zvd1C-8zsqY",
+    "_7aHKuoXiAE",
+    "bKBtzNVNa3I",
+    "eXUA1oY972E",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "héo",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ",
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "vàng lùn",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ",
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "lùn xoắn lá",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ",
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "vệ sinh đồng ruộng",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ",
+    "F-AXmP4tSJQ",
+    "Qe8BSEEBjw8"
+   ]
+  },
+  {
+   "id": "gieo sạ",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ",
+    "hDbBB3cY3lk",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "pm - 40 plus",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ"
+   ]
+  },
+  {
+   "id": "game 247",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "8hn7TGw2LjQ"
+   ]
+  },
+  {
+   "id": "rầy phấn trắng",
+   "type": "Pest_Disease",
+   "kind": "insect",
+   "agrovoc_uri": "",
+   "videos": [
+    "9qu5cv63hc8"
+   ]
+  },
+  {
+   "id": "sâu cuốn lá",
+   "type": "Pest_Disease",
+   "kind": "insect",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_30305",
+   "videos": [
+    "AVESItOjOWw",
+    "M6QvMmUDR7E",
+    "SN_taVMWw8k",
+    "Wqodv5HPkE0",
+    "eXUA1oY972E",
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "rầy lưng trắng",
+   "type": "Pest_Disease",
+   "kind": "insect",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_30745",
+   "videos": [
+    "AVESItOjOWw",
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "khô vằn",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_33858",
+   "videos": [
+    "AVESItOjOWw",
+    "hDbBB3cY3lk"
+   ]
+  },
+  {
+   "id": "trevor",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "sezona",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "penalty gold",
+   "type": "Pesticide_Fertilizer",
+   "kind": "other",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "panano",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "katana",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw",
+    "Qe8BSEEBjw8"
+   ]
+  },
+  {
+   "id": "kazuto",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "filia",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "fujione",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "AVESItOjOWw"
+   ]
+  },
+  {
+   "id": "ổi",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_6315",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "_7aHKuoXiAE"
+   ]
+  },
+  {
+   "id": "tưới nước",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo",
+    "_7aHKuoXiAE"
+   ]
+  },
+  {
+   "id": "bón lót",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "cải tạo đất",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_28717",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "HQtAJ2G0AOs",
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "phân hữu cơ",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "ERr02Es6vvg",
+    "Hob_2QWOsVc",
+    "OHCMuyPd3R8",
+    "QZVt_l2jcFc",
+    "U-fy4IrSePo",
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "_7aHKuoXiAE",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "rụng lá",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "tạo tán",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "DNcu1yJ0zyA",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "xoăn lá",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "ERr02Es6vvg"
+   ]
+  },
+  {
+   "id": "bạc lá",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_24383",
+   "videos": [
+    "ERr02Es6vvg",
+    "SN_taVMWw8k"
+   ]
+  },
+  {
+   "id": "đất chua",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "ERr02Es6vvg",
+    "Hob_2QWOsVc",
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "đất mặn",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "ERr02Es6vvg",
+    "Hob_2QWOsVc",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "ớt",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1287",
+   "videos": [
+    "ERr02Es6vvg",
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "bông bạc",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "lép hạt",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ",
+    "SN_taVMWw8k",
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "cày lật gốc rạ",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "phơi ải",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "bẫy đèn",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "cháy rầy",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "giống kháng",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ",
+    "WdA1t2vXTMU"
+   ]
+  },
+  {
+   "id": "thả vịt",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "lùn sọc đen",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "phenobucarb",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "F-AXmP4tSJQ"
+   ]
+  },
+  {
+   "id": "bòn bon",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_24347",
+   "videos": [
+    "HQtAJ2G0AOs"
+   ]
+  },
+  {
+   "id": "thoát nước",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "HQtAJ2G0AOs",
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "kích rễ",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "HQtAJ2G0AOs",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "cà phê",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1720",
+   "videos": [
+    "HQtAJ2G0AOs",
+    "Hob_2QWOsVc",
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "thán thư",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1761",
+   "videos": [
+    "HQtAJ2G0AOs"
+   ]
+  },
+  {
+   "id": "xử lý đất",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "HQtAJ2G0AOs"
+   ]
+  },
+  {
+   "id": "tưới nhỏ giọt",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "HQtAJ2G0AOs"
+   ]
+  },
+  {
+   "id": "dap",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fertilizer",
+   "agrovoc_uri": "",
+   "videos": [
+    "Hob_2QWOsVc",
+    "lLZrIxOlH_s"
+   ]
+  },
+  {
+   "id": "bưởi",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_1642",
+   "videos": [
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "ipm",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "Hob_2QWOsVc"
+   ]
+  },
+  {
+   "id": "sầu riêng",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_2414",
+   "videos": [
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "nhãn",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_16539",
+   "videos": [
+    "Hob_2QWOsVc"
+   ]
+  },
+  {
+   "id": "thanh long",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_34617",
+   "videos": [
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "tỉa cành",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "Hob_2QWOsVc",
+    "OHCMuyPd3R8",
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "làm cỏ",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_8345",
+   "videos": [
+    "Hob_2QWOsVc"
+   ]
+  },
+  {
+   "id": "chuối",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_4993",
+   "videos": [
+    "Hob_2QWOsVc"
+   ]
+  },
+  {
+   "id": "suy thoái đất",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_34823",
+   "videos": [
+    "Hob_2QWOsVc",
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "trichoderma",
+   "type": "Pesticide_Fertilizer",
+   "kind": "bio",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_15814",
+   "videos": [
+    "Hob_2QWOsVc"
+   ]
+  },
+  {
+   "id": "xoài",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_4575",
+   "videos": [
+    "Hob_2QWOsVc",
+    "U-fy4IrSePo",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "thối gốc",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "OHCMuyPd3R8",
+    "eXUA1oY972E"
+   ]
+  },
+  {
+   "id": "cà chua",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_4475",
+   "videos": [
+    "QZVt_l2jcFc"
+   ]
+  },
+  {
+   "id": "dưa leo",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_2004",
+   "videos": [
+    "QZVt_l2jcFc"
+   ]
+  },
+  {
+   "id": "mía",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_6727",
+   "videos": [
+    "QZVt_l2jcFc"
+   ]
+  },
+  {
+   "id": "beam",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "Qe8BSEEBjw8"
+   ]
+  },
+  {
+   "id": "trin plus 400s",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "SN_taVMWw8k"
+   ]
+  },
+  {
+   "id": "antian 200sc",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "SN_taVMWw8k"
+   ]
+  },
+  {
+   "id": "ốc bươu vàng",
+   "type": "Pest_Disease",
+   "kind": "snail",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_33400",
+   "videos": [
+    "SN_taVMWw8k"
+   ]
+  },
+  {
+   "id": "bọ trĩ",
+   "type": "Pest_Disease",
+   "kind": "insect",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_7757",
+   "videos": [
+    "SN_taVMWw8k"
+   ]
+  },
+  {
+   "id": "phytophthora",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_5844",
+   "videos": [
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "vàng lá thối rễ",
+   "type": "Pest_Disease",
+   "kind": "disease",
+   "agrovoc_uri": "",
+   "videos": [
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "chôm chôm",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_5127",
+   "videos": [
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "rụng quả",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "U-fy4IrSePo"
+   ]
+  },
+  {
+   "id": "ph đất",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "quản lý nước",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_8320",
+   "videos": [
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY",
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "đất bạc màu",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "WdA1t2vXTMU"
+   ]
+  },
+  {
+   "id": "đất cát",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "WdA1t2vXTMU",
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "hồ tiêu",
+   "type": "Crop",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_5919",
+   "videos": [
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "đất thịt",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "dolomite",
+   "type": "Pesticide_Fertilizer",
+   "kind": "amendment",
+   "agrovoc_uri": "",
+   "videos": [
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "độ mặn",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "http://aims.fao.org/aos/agrovoc/c_6751",
+   "videos": [
+    "Zvd1C-8zsqY"
+   ]
+  },
+  {
+   "id": "đất phù sa",
+   "type": "Soil",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "còi cọc",
+   "type": "Symptom",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "bKBtzNVNa3I"
+   ]
+  },
+  {
+   "id": "tưới ngập khô xen kẽ",
+   "type": "Technique",
+   "kind": "",
+   "agrovoc_uri": "",
+   "videos": [
+    "eXUA1oY972E"
+   ]
+  },
+  {
+   "id": "nativo",
+   "type": "Pesticide_Fertilizer",
+   "kind": "fungicide",
+   "agrovoc_uri": "",
+   "videos": [
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "ba lưỡi búa",
+   "type": "Pesticide_Fertilizer",
+   "kind": "insecticide",
+   "agrovoc_uri": "",
+   "videos": [
+    "jSEwcloOvSk"
+   ]
+  },
+  {
+   "id": "fenosan",
+   "type": "Pesticide_Fertilizer",
+   "kind": "other",
+   "agrovoc_uri": "",
+   "videos": [
+    "lLZrIxOlH_s"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "dolomite",
+   "type": "IMPROVES",
+   "target": "đất mặn",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "Zvd1C-8zsqY",
+     "start": 2905,
+     "url": "https://www.youtube.com/watch?v=Zvd1C-8zsqY&t=2905s",
+     "sentence": "đối với đất mặn này thì chúng ta nên bón lót cái vôi hoặc là cái đô lô mai thì nhờ cái vôi này nó sao cũng cũng sẽ cũng sẽ giảm cái độ mặn trong đất và giúp cho cái cây lúa chúng ta nó có cái môi trường thuận lợi ngay từ đầu.",
+     "weight": 0.7,
+     "rule": "biện pháp + cải tạo/hạ/giảm/nâng pH + đất"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "dolomite",
+   "type": "IMPROVES",
+   "target": "độ mặn",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "Zvd1C-8zsqY",
+     "start": 2905,
+     "url": "https://www.youtube.com/watch?v=Zvd1C-8zsqY&t=2905s",
+     "sentence": "đối với đất mặn này thì chúng ta nên bón lót cái vôi hoặc là cái đô lô mai thì nhờ cái vôi này nó sao cũng cũng sẽ cũng sẽ giảm cái độ mặn trong đất và giúp cho cái cây lúa chúng ta nó có cái môi trường thuận lợi ngay từ đầu.",
+     "weight": 0.7,
+     "rule": "biện pháp + cải tạo/hạ/giảm/nâng pH + đất"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "lem lép hạt",
+   "type": "HAS_SYMPTOM",
+   "target": "gãy cổ bông",
+   "score": 0.75,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "3AHaQISJyEw",
+     "start": 141,
+     "url": "https://www.youtube.com/watch?v=3AHaQISJyEw&t=141s",
+     "sentence": "… thụ phấn và cuối cùng là ở giai đoạn chỗ chính thì nó sẽ làm lem lép hạt rồi dẫn tới là gãy cổ bông rồi tỉ lệ x xác nó giảm đi cho nên việc phòng trị đạo ôn …",
+     "weight": 0.75,
+     "rule": "sâu bệnh + gây/biểu hiện/do + triệu chứng"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "bạc lá",
+   "score": 0.75,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "SN_taVMWw8k",
+     "start": 321,
+     "url": "https://www.youtube.com/watch?v=SN_taVMWw8k&t=321s",
+     "sentence": "còn gọi là cháy bìa lá lúa bệnh do vi khuẩn santomas orige gây ra vi khuẩn này sẽ xâm nhập vào cây lúa thông thông qua các vết thương cơ giới do mưa bão gây ra và",
+     "weight": 0.75,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "SN_taVMWw8k",
+     "start": 362,
+     "url": "https://www.youtube.com/watch?v=SN_taVMWw8k&t=362s",
+     "sentence": "… giảm bông lúa ngắn sẽ dẫn đến giảm suất năng suất để quản lý tốt bệnh bạc lá lúa công ty trách nhiệm hữ hạn phú nông giới thiệu đến bà con sản phẩm …",
+     "weight": 0.75,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "lùn xoắn lá",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 84,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=84s",
+     "sentence": "trường hợp lúa bị rầy nâu truyền bệnh virus gây bệnh vàng lùn, lùn xoắn lá sẽ gây thất thu hoàn toàn năng suất.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "rầy lưng trắng",
+   "score": 0.978,
+   "n_videos": 2,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 226,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=226s",
+     "sentence": "nay có một số đối tượng dịch hại cũng đang phát sinh và có nguy cơ gây hại rộng ở cái vụ đông xuân và cho các đối tượng như là giày nâu rầy lưng trắng sâu cuốn lá nhỏ chuột hại và bệnh đạo ôn cổ bông trên các trà lúa đã chỗ",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 123,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=123s",
+     "sentence": "rầy lưng trắng hại lúa.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 123,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=123s",
+     "sentence": "rầy lưng trắng hại nặng trên các giống lúa nhiễm rầy, lúa lai, ruộng lúa cấy dày, bón nhiều đạm.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "rầy nâu",
+   "score": 0.978,
+   "n_videos": 2,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 226,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=226s",
+     "sentence": "nay có một số đối tượng dịch hại cũng đang phát sinh và có nguy cơ gây hại rộng ở cái vụ đông xuân và cho các đối tượng như là giày nâu rầy lưng trắng sâu cuốn lá nhỏ chuột hại và bệnh đạo ôn cổ bông trên các trà lúa đã chỗ",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 42,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=42s",
+     "sentence": "rầy nâu hại lúa phát sinh và gây hại nặng vào giai đoạn lúa trổ xong, giai đoạn ngậm sữa và bắt đầu chín.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 84,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=84s",
+     "sentence": "trường hợp lúa bị rầy nâu truyền bệnh virus gây bệnh vàng lùn, lùn xoắn lá sẽ gây thất thu hoàn toàn năng suất.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "sâu cuốn lá",
+   "score": 0.978,
+   "n_videos": 2,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 226,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=226s",
+     "sentence": "nay có một số đối tượng dịch hại cũng đang phát sinh và có nguy cơ gây hại rộng ở cái vụ đông xuân và cho các đối tượng như là giày nâu rầy lưng trắng sâu cuốn lá nhỏ chuột hại và bệnh đạo ôn cổ bông trên các trà lúa đã chỗ",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "eXUA1oY972E",
+     "start": 49,
+     "url": "https://www.youtube.com/watch?v=eXUA1oY972E&t=49s",
+     "sentence": "… dẫn đến có nhiều lứa sâu khác nhau trên rộn vụ đông xuân năm nay sâu cuốn lá có chiều hướng phát triển mạnh ở nhiều địa phương lúa chưa làm đồng đã phải phun từ hai đến ba lần thuốc trừ sâu vụ …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "sâu đục thân",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 0,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=0s",
+     "sentence": "nhận biết, thời kỳ mạ, sâu đục thân đục qua bẹ ngoài đến nọn giữa cắn phá làm cho rảnh lúa bị héo.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "thối gốc",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "eXUA1oY972E",
+     "start": 568,
+     "url": "https://www.youtube.com/watch?v=eXUA1oY972E&t=568s",
+     "sentence": "lá thưa qúy khán giả đầu dụ đông xuân nhiều diện tích lúa có xuất hiện tình trạng bệnh đạo ôn và vi khuẩn thối gốc gây hại nặng đây là đối tượng nguy hiểm và thường xuyên xuất hiện ở …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "vàng lùn",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 84,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=84s",
+     "sentence": "trường hợp lúa bị rầy nâu truyền bệnh virus gây bệnh vàng lùn, lùn xoắn lá sẽ gây thất thu hoàn toàn năng suất.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "đạo ôn",
+   "score": 1.0,
+   "n_videos": 5,
+   "evidence": [
+    {
+     "video": "3AHaQISJyEw",
+     "start": 0,
+     "url": "https://www.youtube.com/watch?v=3AHaQISJyEw&t=0s",
+     "sentence": "lúa càng xanh thì cái mức độ mà nhiễm đạo ôm nó càng nặng",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "3AHaQISJyEw",
+     "start": 35,
+     "url": "https://www.youtube.com/watch?v=3AHaQISJyEw&t=35s",
+     "sentence": "… đoạn từ đẻ nhánh đến đẻ nhánh gộ đến làm đồng đó thì ba trà lúa đều có nguy cơ nhiễm đạo ôn và hôm nay thì xương lạc sẽ quyết định làm một clip về đạo ôn …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "3AHaQISJyEw",
+     "start": 99,
+     "url": "https://www.youtube.com/watch?v=3AHaQISJyEw&t=99s",
+     "sentence": "… về sau nó cực kỳ quan trọng kính thưa qúy bà con thân mến thì đạo ôn tấn công trên lúa là sẽ để lại thiệt hại rất là lớn ở giai đoạn đầu thì nó …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "ERr02Es6vvg",
+     "start": 669,
+     "url": "https://www.youtube.com/watch?v=ERr02Es6vvg&t=669s",
+     "sentence": "vừa ờ kiểm soát tốt được các nấm bệnh hay gọi là quản lý được cái nấm khuẩn đặc biệt là đạo ôn và cháy bì lá vi khuẩn tấn công trên cây lúa của mình.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 123,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=123s",
+     "sentence": "… làm cho hạt bị đen và bị lép quy luật phát sinh gây hại của bệnh đạo ôn nấm tồn tại trên tàn dư của cây trồng như lúa chét cỏ dại bào tử thường phát sinh vào ban đêm gây bệnh tùy theo …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 164,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=164s",
+     "sentence": "nấm tiết ra một số độc tú như axit picolinic và picin có tác dụng kìm hãm hô hấp và phân hủy các enzyme của cây kìm hãn sự sinh trưởng của cây lúa làm cho cây lúa bị nhiễm nặng sẽ rất khó phục hồi nấm đạo ôn được tồn tại ở dạng sợi nấm bào tử ở trong dơm dạ và hạt giống bị bệnh",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 331,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=331s",
+     "sentence": "đối với cây núa và giúp bảo vệ năng suất mùa mạng trên đây là những biện pháp của trạm khuyến đông thủy nguyên hướng dẫn các cô bác anh chị các biện pháp để phòng trừ bệnh đạo ôn hiệu quả trên cây lúa hẹn gặp các cô bác anh chị ở những video",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "eXUA1oY972E",
+     "start": 568,
+     "url": "https://www.youtube.com/watch?v=eXUA1oY972E&t=568s",
+     "sentence": "lá thưa qúy khán giả đầu dụ đông xuân nhiều diện tích lúa có xuất hiện tình trạng bệnh đạo ôn và vi khuẩn thối gốc gây hại nặng đây là đối tượng nguy hiểm và …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "eXUA1oY972E",
+     "start": 609,
+     "url": "https://www.youtube.com/watch?v=eXUA1oY972E&t=609s",
+     "sentence": "những ruộng lúa này chỉ xuất hiện triệu chứng lá lúa bị đạo ôn ở phía bên trên mầm bệnh vi khuẩn ở dưới gốc thường khó phát hiện …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "hDbBB3cY3lk",
+     "start": 91,
+     "url": "https://www.youtube.com/watch?v=hDbBB3cY3lk&t=91s",
+     "sentence": "tới gặp tháng mưa dầm, lúa phượt nên bị đạo ôn đánh sập.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "hDbBB3cY3lk",
+     "start": 572,
+     "url": "https://www.youtube.com/watch?v=hDbBB3cY3lk&t=572s",
+     "sentence": "bà con thân mến, qua những cái thước hình mà chúng ta thăm khám cái ruộng lúa đang thu hoạch đó bà con, thì chắc chắn là chúng ta sẽ quyết định mình hỗ trợ cái đạo ôn ở những cử sau, ứng với cái ruộng lúa của anh qúy và những cái nhà nông có trà lúa tương tự đó bà con ha.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 0,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=0s",
+     "sentence": "… mừng cô bác anh chị đến với video hướng dẫn các biện pháp phòng trừ bệnh đạo ôn trên lúa trong chuỗi video hướng dẫn kỹ thuật sản xuất nông nghiệp của trạm khuyến nông …",
+     "weight": 0.75,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 40,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=40s",
+     "sentence": "… bông và có thể dẫn đến giảm năng suất của cây lúa nguyên nhân của bệnh đạo ôn trên cây lúa là do một loại nấm gây ra loại nấm này có tên khoa học",
+     "weight": 0.75,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 207,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=207s",
+     "sentence": "… cân đối thừa đạm để giúp các cô bác có thể phòng trù tốt nhất bệnh đạo ôn trên cây lúa trạm khyến nông thủy nguyên sau đây sẽ hướng dẫn các cô bác anh trị …",
+     "weight": 0.75,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "đạo ôn cổ bông",
+   "score": 0.978,
+   "n_videos": 2,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 226,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=226s",
+     "sentence": "nay có một số đối tượng dịch hại cũng đang phát sinh và có nguy cơ gây hại rộng ở cái vụ đông xuân và cho các đối tượng như là giày nâu rầy lưng trắng sâu cuốn lá nhỏ chuột hại và bệnh đạo ôn cổ bông trên các trà lúa đã chỗ",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "AVESItOjOWw",
+     "start": 809,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=809s",
+     "sentence": "là tbr225 và khang dân 18 hoặc là thiên lưu 8 đài tháng 8 thì đấy là một trong những cái cái giống màu lúa mì nhiễm các bệnh đạo ôn cổ bông thì bà con cần thế này chú ý và đặc biệt và con cũng chỉ cần chú ý cái đối tượng chuột hại",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    },
+    {
+     "video": "lLZrIxOlH_s",
+     "start": 442,
+     "url": "https://www.youtube.com/watch?v=lLZrIxOlH_s&t=442s",
+     "sentence": "tiếp theo là giai đoạn nước bắp trổ để tránh được cái tình trạng là bị đạo ôn cổ bông tấn công trên ruộng lúa của mình.",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "đạo ôn lá",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "eXUA1oY972E",
+     "start": 568,
+     "url": "https://www.youtube.com/watch?v=eXUA1oY972E&t=568s",
+     "sentence": "… đó cần có giải pháp quản lý hiệu quả giúp bảo toàn năng suất lúa ruộng lúa này bị đạo ô lá nặng khi kiểm tra kỹ chủ ruộng thấy có vi khuẩn gây thối gốc ở …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "lúa",
+   "type": "AFFECTED_BY",
+   "target": "ốc bươu vàng",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "SN_taVMWw8k",
+     "start": 121,
+     "url": "https://www.youtube.com/watch?v=SN_taVMWw8k&t=121s",
+     "sentence": "… bị lép lửng sẽ ảnh hưởng trực tiếp đến năng suất và chất lượng hạt lúa ốc bu vàng diện tích nhiễm ốc bu vàng là 1918 mật số phổ biến trên đồng từ …",
+     "weight": 0.85,
+     "rule": "cây + từ tín hiệu (bị/hại) + sâu bệnh"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "rầy lưng trắng",
+   "type": "TREATED_BY",
+   "target": "giống kháng",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 123,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=123s",
+     "sentence": "biện pháp phòng bệnh: sử dụng giống lúa kháng rầy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "rầy nâu",
+   "type": "TREATED_BY",
+   "target": "bón phân cân đối",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 84,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=84s",
+     "sentence": "các biện pháp phòng trừ, sử dụng giống lúa kháng rầy, gieo cấy mật độ thích hợp, bón phân cân đối, thả vịt vào ruộng để diệt rầy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "rầy nâu",
+   "type": "TREATED_BY",
+   "target": "giống kháng",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 84,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=84s",
+     "sentence": "các biện pháp phòng trừ, sử dụng giống lúa kháng rầy, gieo cấy mật độ thích hợp, bón phân cân đối, thả vịt vào ruộng để diệt rầy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "rầy nâu",
+   "type": "TREATED_BY",
+   "target": "panano",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 599,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=599s",
+     "sentence": "đối với lại cái đối tượng sâu cuốn lá nhỏ thì và con có thể dùng như các loại thuốc như nào trevor này sezona này hoặc là director ở thì có thể kết hợp và một gói penalty để phun trừ rầy hoặc là gói panano này bà con có thể trị đặc trị rầy nâu có thì",
+     "weight": 0.85,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "rầy nâu",
+   "type": "TREATED_BY",
+   "target": "pm - 40 plus",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "8hn7TGw2LjQ",
+     "start": 191,
+     "url": "https://www.youtube.com/watch?v=8hn7TGw2LjQ&t=191s",
+     "sentence": "tắc 4 đúng bà con có thể sử dụng thuốc chữa đầy pm-40 plus để quản lý rầy nâu sản phẩm với cơ chế tác động độc đáo giúp phòng trừ rầy nâu qua đường tiếp xúc bị đọc có khả năng thấm sâu hiệu lực diệt trừ nhanh và mạnh hiệu quả tối đa thuốc không gây nóng và lúa đồng thời thuốc",
+     "weight": 0.85,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "rầy nâu",
+   "type": "TREATED_BY",
+   "target": "thả vịt",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 84,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=84s",
+     "sentence": "các biện pháp phòng trừ, sử dụng giống lúa kháng rầy, gieo cấy mật độ thích hợp, bón phân cân đối, thả vịt vào ruộng để diệt rầy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu cuốn lá",
+   "type": "TREATED_BY",
+   "target": "ba lưỡi búa",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "jSEwcloOvSk",
+     "start": 434,
+     "url": "https://www.youtube.com/watch?v=jSEwcloOvSk&t=434s",
+     "sentence": "còn mà sâu quá bà con sâu thì em dùng thẻ ba lưỡi búa này để diệt sâu cuốn lá nghe không sâu diệt sâu cuốn lá đó bà con ba lưỡi búa a em …",
+     "weight": 0.85,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu cuốn lá",
+   "type": "TREATED_BY",
+   "target": "sezona",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 599,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=599s",
+     "sentence": "đối với lại cái đối tượng sâu cuốn lá nhỏ thì và con có thể dùng như các loại thuốc như nào trevor này sezona này hoặc là director ở thì có thể kết hợp và một gói penalty để phun trừ rầy hoặc là gói panano này bà con có thể trị đặc trị rầy nâu có thì",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu cuốn lá",
+   "type": "TREATED_BY",
+   "target": "trevor",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 599,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=599s",
+     "sentence": "đối với lại cái đối tượng sâu cuốn lá nhỏ thì và con có thể dùng như các loại thuốc như nào trevor này sezona này hoặc là director ở thì có thể kết hợp và một gói penalty để phun trừ rầy hoặc là gói panano này bà con có thể trị đặc trị rầy nâu có thì",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu đục thân",
+   "type": "HAS_SYMPTOM",
+   "target": "héo",
+   "score": 0.75,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 0,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=0s",
+     "sentence": "nhận biết, thời kỳ mạ, sâu đục thân đục qua bẹ ngoài đến nọn giữa cắn phá làm cho rảnh lúa bị héo.",
+     "weight": 0.75,
+     "rule": "sâu bệnh + gây/biểu hiện/do + triệu chứng"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu đục thân",
+   "type": "TREATED_BY",
+   "target": "bón phân cân đối",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 42,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=42s",
+     "sentence": "biện pháp phòng trừ, vệ sinh đồng ruộng, cày lật gốc rạ, phơi ải sau khi thu hoạch, bón phân cân đối, hợp lý, theo dõi các đợt bướm ra quanh năm, đốt đèn bẫy bướm hoặc ngắt ổ trứng đem tiêu hủy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu đục thân",
+   "type": "TREATED_BY",
+   "target": "bẫy đèn",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 42,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=42s",
+     "sentence": "biện pháp phòng trừ, vệ sinh đồng ruộng, cày lật gốc rạ, phơi ải sau khi thu hoạch, bón phân cân đối, hợp lý, theo dõi các đợt bướm ra quanh năm, đốt đèn bẫy bướm hoặc ngắt ổ trứng đem tiêu hủy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu đục thân",
+   "type": "TREATED_BY",
+   "target": "cày lật gốc rạ",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 42,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=42s",
+     "sentence": "biện pháp phòng trừ, vệ sinh đồng ruộng, cày lật gốc rạ, phơi ải sau khi thu hoạch, bón phân cân đối, hợp lý, theo dõi các đợt bướm ra quanh năm, đốt đèn bẫy bướm hoặc ngắt ổ trứng đem tiêu hủy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu đục thân",
+   "type": "TREATED_BY",
+   "target": "phơi ải",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 42,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=42s",
+     "sentence": "biện pháp phòng trừ, vệ sinh đồng ruộng, cày lật gốc rạ, phơi ải sau khi thu hoạch, bón phân cân đối, hợp lý, theo dõi các đợt bướm ra quanh năm, đốt đèn bẫy bướm hoặc ngắt ổ trứng đem tiêu hủy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "sâu đục thân",
+   "type": "TREATED_BY",
+   "target": "vệ sinh đồng ruộng",
+   "score": 0.45,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "F-AXmP4tSJQ",
+     "start": 42,
+     "url": "https://www.youtube.com/watch?v=F-AXmP4tSJQ&t=42s",
+     "sentence": "biện pháp phòng trừ, vệ sinh đồng ruộng, cày lật gốc rạ, phơi ải sau khi thu hoạch, bón phân cân đối, hợp lý, theo dõi các đợt bướm ra quanh năm, đốt đèn bẫy bướm hoặc ngắt ổ trứng đem tiêu hủy.",
+     "weight": 0.45,
+     "rule": "THEO CHỦ ĐỀ: câu nêu biện pháp, sâu bệnh đang bàn ở các câu trước"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "vôi",
+   "type": "IMPROVES",
+   "target": "đất chua",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "WdA1t2vXTMU",
+     "start": 1705,
+     "url": "https://www.youtube.com/watch?v=WdA1t2vXTMU&t=1705s",
+     "sentence": "… khi nó bị oxi hóa rồi là những h + mà nó làm cho chất đất chua đó thì mình là dùng nước ngọt mình rửa ra mình rửa ra rồi sau đó thì mình bón vôi vào để nó tăng ph để nó mà khi tăng ph rồi như nãy chúng …",
+     "weight": 0.7,
+     "rule": "biện pháp + cải tạo/hạ/giảm/nâng pH + đất"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "vôi",
+   "type": "IMPROVES",
+   "target": "đất mặn",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "Zvd1C-8zsqY",
+     "start": 2905,
+     "url": "https://www.youtube.com/watch?v=Zvd1C-8zsqY&t=2905s",
+     "sentence": "đối với đất mặn này thì chúng ta nên bón lót cái vôi hoặc là cái đô lô mai thì nhờ cái vôi này nó sao cũng cũng sẽ cũng sẽ giảm cái độ mặn trong đất và giúp cho cái cây lúa chúng ta nó có cái môi trường thuận lợi ngay từ đầu.",
+     "weight": 0.7,
+     "rule": "biện pháp + cải tạo/hạ/giảm/nâng pH + đất"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "vôi",
+   "type": "IMPROVES",
+   "target": "độ mặn",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "Zvd1C-8zsqY",
+     "start": 2905,
+     "url": "https://www.youtube.com/watch?v=Zvd1C-8zsqY&t=2905s",
+     "sentence": "đối với đất mặn này thì chúng ta nên bón lót cái vôi hoặc là cái đô lô mai thì nhờ cái vôi này nó sao cũng cũng sẽ cũng sẽ giảm cái độ mặn trong đất và giúp cho cái cây lúa chúng ta nó có cái môi trường thuận lợi ngay từ đầu.",
+     "weight": 0.7,
+     "rule": "biện pháp + cải tạo/hạ/giảm/nâng pH + đất"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "đạo ôn",
+   "type": "AVOID_FOR",
+   "target": "phân đạm",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "Qe8BSEEBjw8",
+     "start": 207,
+     "url": "https://www.youtube.com/watch?v=Qe8BSEEBjw8&t=207s",
+     "sentence": "… ở ven làng ở chân dượng thiếu nước hoặc bón phân không cân đối thừa đạm để giúp các cô bác có thể phòng trù tốt nhất bệnh đạo ôn trên cây lúa trạm khyến nông thủy nguyên sau đây sẽ hướng dẫn các cô …",
+     "weight": 0.85,
+     "rule": "có từ phủ định (không/đừng/tránh)"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "đạo ôn",
+   "type": "TREATED_BY",
+   "target": "fenosan",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "lLZrIxOlH_s",
+     "start": 401,
+     "url": "https://www.youtube.com/watch?v=lLZrIxOlH_s&t=401s",
+     "sentence": "super và fenosan để có thể là vừa quản lý đạo ôn, vừa giúp lúa hấp thu phân bón được nhanh hơn trong giai đoạn này bà con nhé.",
+     "weight": 0.85,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    },
+    {
+     "video": "lLZrIxOlH_s",
+     "start": 318,
+     "url": "https://www.youtube.com/watch?v=lLZrIxOlH_s&t=318s",
+     "sentence": "và sau khi bón ở thời điểm này ruộng có bị mà đạo ôn nữa thì chúng ta sẽ phun cái bộ đôi giải pháp đó là sản phẩm fenosan atb",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "đạo ôn",
+   "type": "TREATED_BY",
+   "target": "fullsize",
+   "score": 0.85,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "hDbBB3cY3lk",
+     "start": 408,
+     "url": "https://www.youtube.com/watch?v=hDbBB3cY3lk&t=408s",
+     "sentence": "còn a những anh chú nào mà à theo xu hướng mà ờ muốn phối rời từng loại đó thì bà con mình có thể sử dụng cái fullsize để đặc trị a đạo ôn.",
+     "weight": 0.85,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    },
+    {
+     "video": "hDbBB3cY3lk",
+     "start": 613,
+     "url": "https://www.youtube.com/watch?v=hDbBB3cY3lk&t=613s",
+     "sentence": "còn riêng cái cử mà cuối cùng đó, thì mình có thể dùng full size bà con, full size để mình quản lý cái đạo ôn trên nhánh vé và trên cuốn hạt.",
+     "weight": 0.85,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "đạo ôn cổ bông",
+   "type": "IS_A",
+   "target": "đạo ôn",
+   "score": 1.0,
+   "n_videos": 0,
+   "evidence": [],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "đạo ôn cổ bông",
+   "type": "TREATED_BY",
+   "target": "filia",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 767,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=767s",
+     "sentence": "… đã bị bệnh đạo ôn lá nào thì bà con cần tiến hành phun trứng bệnh đạo ôn cổ bông bằng một trong các loại thuốc đặc hiệu như là katara cả kazuto là thuốc filia fuji - one thì bà con cần tiến hành là đặc biệt là trên những …",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "đạo ôn cổ bông",
+   "type": "TREATED_BY",
+   "target": "fujione",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 767,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=767s",
+     "sentence": "… đã bị bệnh đạo ôn lá nào thì bà con cần tiến hành phun trứng bệnh đạo ôn cổ bông bằng một trong các loại thuốc đặc hiệu như là katara cả kazuto là thuốc filia fuji - one thì bà con cần tiến hành là đặc biệt là trên những giống nhiễm như",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "đạo ôn cổ bông",
+   "type": "TREATED_BY",
+   "target": "katana",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 767,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=767s",
+     "sentence": "… đã bị bệnh đạo ôn lá nào thì bà con cần tiến hành phun trứng bệnh đạo ôn cổ bông bằng một trong các loại thuốc đặc hiệu như là katara cả kazuto là thuốc filia fuji - one thì bà con cần tiến hành là …",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "KHỚP"
+  },
+  {
+   "source": "đạo ôn cổ bông",
+   "type": "TREATED_BY",
+   "target": "kazuto",
+   "score": 0.7,
+   "n_videos": 1,
+   "evidence": [
+    {
+     "video": "AVESItOjOWw",
+     "start": 767,
+     "url": "https://www.youtube.com/watch?v=AVESItOjOWw&t=767s",
+     "sentence": "… đã bị bệnh đạo ôn lá nào thì bà con cần tiến hành phun trứng bệnh đạo ôn cổ bông bằng một trong các loại thuốc đặc hiệu như là katara cả kazuto là thuốc filia fuji - one thì bà con cần tiến hành là đặc biệt …",
+     "weight": 0.7,
+     "rule": "sâu bệnh + từ tín hiệu (trị/phòng/phun) + biện pháp"
+    }
+   ],
+   "verdict": "CHƯA RÕ"
+  },
+  {
+   "source": "đạo ôn lá",
+   "type": "IS_A",
+   "target": "đạo ôn",
+   "score": 1.0,
+   "n_videos": 0,
+   "evidence": [],
+   "verdict": "CHƯA RÕ"
+  }
+ ],
+ "rejected": [
+  {
+   "source": "đạo ôn",
+   "type": "TREATED_BY",
+   "target": "phân lân",
+   "reason": "phân bón không phải thuốc trị sâu bệnh",
+   "sentence": "dạ vâng, như vậy thì với cái liều lượng được khuyến cáo mà khi sử dụng đồng á thì bà con mình nên sử dụng khoảng 30 mg trên 1 lít nước hoặc là bà con mình có thể sử dụng phức hợp đồng kết hợp với lân hữu hiệu ở một cái liều lượng mà hợp lý để có thể là mang lại hiệu quả cao mà không gây hại cho cây ",
+   "url": "https://www.youtube.com/watch?v=ERr02Es6vvg&t=709s"
+  },
+  {
+   "source": "đạo ôn",
+   "type": "TREATED_BY",
+   "target": "phân đạm",
+   "reason": "phân bón không phải thuốc trị sâu bệnh",
+   "sentence": "tuy nhiên, đối trường hợp mà nhà nông chúng ta đã xác định đúng cái thời điểm bón phân đón đồng á thì với công thức 3 3 3 này có phần hơi thấp hơn, nên thường khuyến cáo bà con là nếu mà chúng ta giảm phân đạm thì có thể là bón 3 kg,",
+   "url": "https://www.youtube.com/watch?v=lLZrIxOlH_s&t=318s"
+  }
+ ]
+}

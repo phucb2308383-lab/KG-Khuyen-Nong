@@ -1,0 +1,43 @@
+{
+ "_ghi_chu": "Tài liệu đối chiếu do người làm bài soạn từ các nguồn dưới đây. Chỉ thêm dòng khi đã đọc nguồn. Không có trong đây KHÔNG có nghĩa là sai.",
+ "sources": {
+  "TL1": {"title": "Bài giảng tập huấn sâu bệnh hại lúa (CGSpace, trang không ghi tác giả/năm)", "url": "https://cgspace.cgiar.org/rest/bitstreams/171005/retrieve"},
+  "TL2": {"title": "Thông báo chăm sóc lúa trước-sau trỗ, xã Long Phụng (Quảng Ngãi)", "url": "https://longphung.quangngai.gov.vn/upload/2007093/20260319/Th%C3%B4ng%20b%C3%A1o%20ch%C4%83m%20s%C3%B3c%20l%C3%BAa%20tr%C6%B0%E1%BB%9Bc-sau%20tr%E1%BB%95....pdf"},
+  "TL3": {"title": "Phương án phòng trừ sâu bệnh vụ Thu Mùa 2021, huyện Thạch Thành (Thanh Hóa)", "url": "https://thachthanh.thanhhoa.gov.vn/portal/VanBan/2021-05/5c1cfd9e688e304d103.pdf"},
+  "TL4": {"title": "Corteva Việt Nam: các loại bệnh trên cây lúa (nguồn doanh nghiệp bán thuốc)", "url": "https://www.corteva.com/vn/kien-thuc-nha-nong/cac-loai-benh-tren-cay-lua.html"},
+  "TL5": {"title": "AERU Hertfordshire: Filia = tricyclazole + propiconazole", "url": "https://sitem.herts.ac.uk/aeru/pfc/Reports/3047.htm"},
+  "TL6": {"title": "Bayer Indonesia: Nativo 75WG (đăng ký tại Indonesia)", "url": "https://www.bayer.com/en/id/nativo"},
+  "TL7": {"title": "Tài liệu canh tác lúa (CGSpace 171001)", "url": "https://cgspace.cgiar.org/rest/bitstreams/171001/retrieve"}
+ },
+ "facts": [
+  ["lúa", "AFFECTED_BY", ["rầy nâu", "đạo ôn", "bạc lá", "khô vằn", "vàng lùn", "lùn xoắn lá", "lem lép hạt", "ốc bươu vàng"], "TL1"],
+  ["lúa", "AFFECTED_BY", ["sâu cuốn lá", "sâu đục thân", "rầy lưng trắng"], "TL3"],
+  ["rầy nâu", "HAS_SYMPTOM", ["cháy rầy", "héo"], "TL1"],
+  ["rầy nâu", "TREATED_BY", ["bassa", "applaud", "actara", "giống kháng", "sạ thưa"], "TL1"],
+  ["rầy nâu", "TREATED_BY", ["chess", "pymetrozine", "dinotefuran"], "TL2"],
+  ["rầy nâu", "TREATED_BY", ["chess", "actara", "bassa", "nibas", "penalty gold"], "TL3"],
+  ["rầy lưng trắng", "TREATED_BY", ["chess", "actara", "bassa", "nibas", "penalty gold"], "TL3"],
+  ["đạo ôn", "HAS_SYMPTOM", ["vết hình thoi", "cháy lá", "gãy cổ bông", "thối cổ bông"], "TL1"],
+  ["đạo ôn", "HAS_SYMPTOM", ["lép hạt"], "TL4"],
+  ["đạo ôn", "TREATED_BY", ["tricyclazole", "isoprothiolane"], "TL1"],
+  ["đạo ôn", "TREATED_BY", ["beam", "tricyclazole", "katana", "fujione", "isoprothiolane"], "TL2"],
+  ["đạo ôn", "TREATED_BY", ["beam"], "TL4"],
+  ["đạo ôn", "TREATED_BY", ["filia"], "TL5"],
+  ["đạo ôn", "TREATED_BY", ["nativo"], "TL6"],
+  ["khô vằn", "TREATED_BY", ["nativo"], "TL6"],
+  ["khô vằn", "TREATED_BY", ["giống kháng", "vệ sinh đồng ruộng"], "TL1"],
+  ["đạo ôn", "AVOID_FOR", ["phân đạm"], "TL1"],
+  ["bạc lá", "AVOID_FOR", ["phân đạm"], "TL1"],
+  ["khô vằn", "AVOID_FOR", ["phân đạm"], "TL1"],
+  ["lem lép hạt", "AVOID_FOR", ["phân đạm"], "TL1"],
+  ["bạc lá", "HAS_SYMPTOM", ["cháy lá"], "TL1"],
+  ["vàng lùn", "HAS_SYMPTOM", ["vàng lá", "còi cọc"], "TL1"],
+  ["sâu cuốn lá", "TREATED_BY", ["virtako", "prevathon"], "TL2"],
+  ["sâu cuốn lá", "TREATED_BY", ["virtako"], "TL3"],
+  ["sâu đục thân", "TREATED_BY", ["prevathon"], "TL3"],
+  ["vôi", "IMPROVES", ["đất phèn"], "TL7"],
+  ["thoát nước", "IMPROVES", ["đất phèn"], "TL7"],
+  ["sạ thưa", "RECOMMENDED_IN", ["lúa"], "TL7"],
+  ["giống kháng", "RECOMMENDED_IN", ["lúa"], "TL7"]
+ ]
+}

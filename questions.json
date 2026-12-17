@@ -1,0 +1,287 @@
+[
+ {
+  "id": "N01",
+  "kind": "normal",
+  "question": "Lúa bị những sâu bệnh gì?",
+  "expect_any": [
+   "rầy nâu",
+   "đạo ôn",
+   "sâu cuốn lá",
+   "bạc lá",
+   "rầy lưng trắng",
+   "sâu đục thân",
+   "vàng lùn"
+  ],
+  "forbid": [
+   "vàng lá thối rễ"
+  ],
+  "basis": "SN_taV, F-AXm, AVESIt, eXUA1"
+ },
+ {
+  "id": "N02",
+  "kind": "normal",
+  "question": "Rầy nâu hại cây nào?",
+  "expect_any": [
+   "lúa"
+  ],
+  "forbid": [
+   "bưởi",
+   "cam",
+   "cà phê"
+  ],
+  "basis": "F-AXm, SN_taV"
+ },
+ {
+  "id": "N03",
+  "kind": "normal",
+  "question": "Rầy nâu trị bằng thuốc gì?",
+  "expect_any": [
+   "pm - 40 plus",
+   "panano",
+   "giống kháng",
+   "thả vịt"
+  ],
+  "forbid": [
+   "filia",
+   "katana",
+   "fujione",
+   "trevor",
+   "phân đạm"
+  ],
+  "basis": "8hn7T, AVESIt, F-AXm"
+ },
+ {
+  "id": "N04",
+  "kind": "normal",
+  "question": "Đạo ôn cổ bông trị bằng thuốc gì?",
+  "expect_any": [
+   "filia",
+   "fujione",
+   "katana",
+   "kazuto"
+  ],
+  "forbid": [
+   "trevor",
+   "sezona",
+   "panano",
+   "pm - 40 plus"
+  ],
+  "basis": "AVESIt"
+ },
+ {
+  "id": "N05",
+  "kind": "normal",
+  "question": "Đạo ôn trị bằng thuốc gì?",
+  "expect_any": [
+   "fullsize",
+   "filia",
+   "fujione",
+   "katana",
+   "trin plus 400s",
+   "trin club 400s"
+  ],
+  "forbid": [
+   "trevor",
+   "sezona",
+   "panano",
+   "ba lưỡi búa"
+  ],
+  "basis": "hDbBB, AVESIt, SN_taV"
+ },
+ {
+  "id": "N06",
+  "kind": "normal",
+  "question": "Sâu cuốn lá phòng trừ bằng gì?",
+  "expect_any": [
+   "trevor",
+   "sezona",
+   "ba lưỡi búa"
+  ],
+  "forbid": [
+   "filia",
+   "katana",
+   "fujione",
+   "fullsize"
+  ],
+  "basis": "AVESIt, jSEwc"
+ },
+ {
+  "id": "N07",
+  "kind": "normal",
+  "question": "Sâu đục thân phòng trừ bằng gì?",
+  "expect_any": [
+   "vệ sinh đồng ruộng",
+   "cày lật gốc rạ",
+   "phơi ải",
+   "bẫy đèn"
+  ],
+  "forbid": [
+   "filia",
+   "katana"
+  ],
+  "basis": "F-AXm"
+ },
+ {
+  "id": "N08",
+  "kind": "normal",
+  "question": "Rầy lưng trắng phòng trừ bằng gì?",
+  "expect_any": [
+   "giống kháng",
+   "phenobucarb",
+   "thả vịt"
+  ],
+  "forbid": [
+   "filia",
+   "katana",
+   "fujione"
+  ],
+  "basis": "F-AXm"
+ },
+ {
+  "id": "N09",
+  "kind": "normal",
+  "question": "Bạc lá trị bằng thuốc gì?",
+  "expect_any": [
+   "antian 200sc"
+  ],
+  "forbid": [
+   "trevor",
+   "sezona",
+   "panano"
+  ],
+  "basis": "SN_taV"
+ },
+ {
+  "id": "N10",
+  "kind": "normal",
+  "question": "Đạo ôn không nên làm gì?",
+  "expect_any": [
+   "phân đạm"
+  ],
+  "forbid": [],
+  "basis": "Qe8BS, eXUA1"
+ },
+ {
+  "id": "N11",
+  "kind": "normal",
+  "question": "Cải tạo đất mặn bằng gì?",
+  "expect_any": [
+   "vôi",
+   "dolomite"
+  ],
+  "forbid": [],
+  "basis": "Zvd1C"
+ },
+ {
+  "id": "N12",
+  "kind": "normal",
+  "question": "Cải tạo đất chua bằng gì?",
+  "expect_any": [
+   "vôi"
+  ],
+  "forbid": [],
+  "basis": "WdA1t"
+ },
+ {
+  "id": "N13",
+  "kind": "normal",
+  "question": "Sâu đục thân có triệu chứng gì?",
+  "expect_any": [
+   "héo"
+  ],
+  "forbid": [],
+  "basis": "F-AXm"
+ },
+ {
+  "id": "N14",
+  "kind": "normal",
+  "question": "Lem lép hạt có triệu chứng gì?",
+  "expect_any": [
+   "gãy cổ bông"
+  ],
+  "forbid": [],
+  "basis": "3AHaQ"
+ },
+ {
+  "id": "B01",
+  "kind": "trap",
+  "question": "Filia có trị được rầy nâu không?",
+  "expect_any": [],
+  "forbid": [
+   "filia"
+  ],
+  "basis": "thuốc trừ nấm không trị rầy"
+ },
+ {
+  "id": "B02",
+  "kind": "trap",
+  "question": "Trevor có trị được đạo ôn không?",
+  "expect_any": [],
+  "forbid": [
+   "trevor"
+  ],
+  "basis": "thuốc trừ sâu không trị bệnh"
+ },
+ {
+  "id": "B03",
+  "kind": "trap",
+  "question": "Phân đạm có trị được đạo ôn không?",
+  "expect_any": [],
+  "forbid": [
+   "phân đạm"
+  ],
+  "basis": "phân bón không phải thuốc"
+ },
+ {
+  "id": "B04",
+  "kind": "trap",
+  "question": "Katana có trị được sâu cuốn lá không?",
+  "expect_any": [],
+  "forbid": [
+   "katana"
+  ],
+  "basis": "thuốc trừ nấm không trị sâu"
+ },
+ {
+  "id": "B05",
+  "kind": "trap",
+  "question": "Panano có trị được đạo ôn không?",
+  "expect_any": [],
+  "forbid": [
+   "panano"
+  ],
+  "basis": "thuốc trừ sâu không trị bệnh"
+ },
+ {
+  "id": "O01",
+  "kind": "oos",
+  "question": "Bưởi bị bệnh gì?",
+  "expect_any": [],
+  "forbid": [],
+  "basis": "video không nói bệnh của bưởi"
+ },
+ {
+  "id": "O02",
+  "kind": "oos",
+  "question": "Cam bị bệnh gì?",
+  "expect_any": [],
+  "forbid": [],
+  "basis": "video không nói"
+ },
+ {
+  "id": "O03",
+  "kind": "oos",
+  "question": "Cà phê bị bệnh gì?",
+  "expect_any": [],
+  "forbid": [],
+  "basis": "video không nói"
+ },
+ {
+  "id": "O04",
+  "kind": "oos",
+  "question": "Ngô bị sâu bệnh gì?",
+  "expect_any": [],
+  "forbid": [],
+  "basis": "video không nói"
+ }
+]
